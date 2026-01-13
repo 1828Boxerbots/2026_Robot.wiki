@@ -18,6 +18,8 @@ A four bar system to place fuel from the ground into the hopper system.
 
 Hardware...
 - Motors TBD (Spark MAX) : CAN
+- 2 motors four bar
+- 2 motors for wheels
 
 Sensors...
 - Encoder for Extension Pos : CAN?
