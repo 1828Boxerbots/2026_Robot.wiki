@@ -1,0 +1,1 @@
+https://github.com/REVrobotics/MAXSwerve-Cpp-Template/releases/tag/v2025.1
