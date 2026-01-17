@@ -1,6 +1,6 @@
-## Resources:
+# Resources:
 
-### For Implementing Swerve
+## For Implementing Swerve
 
 [Introduction to Kinematics / Odometry (WPIlib)](https://docs.wpilib.org/en/stable/docs/software/kinematics-and-odometry/intro-and-chassis-speeds.html)
 
@@ -11,9 +11,13 @@
 [Coordinate system tutorial (WPIlib)](https://docs.wpilib.org/en/stable/docs/software/basic-programming/coordinate-system.html)
 
 
-### For Pathplanning / visualization
-[PathPlanner documentation](https://frc.autos/home.html)
+## For Pathplanning / visualization
+### Path Planner
+  > [PathPlanner documentation](https://frc.autos/home.html)
 
+  > [AutoBuilder Configuration Example](https://github.com/mjansen4857/pathplanner/blob/main/examples/cpp/src/main/cpp/subsystems/SwerveSubsystem.cpp)
+
+### Choreo
 [Choreo documentation](https://choreo.autos/)
 
 
