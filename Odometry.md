@@ -1,4 +1,6 @@
-### For resources:
+## Resources:
+### for Implementing Swerve
+
 [Introduction to Kinematics / Odometry (WPIlib)](https://docs.wpilib.org/en/stable/docs/software/kinematics-and-odometry/intro-and-chassis-speeds.html)
 
 [Swerve drive kinematics (WPIlib)](https://docs.wpilib.org/en/stable/docs/software/kinematics-and-odometry/swerve-drive-kinematics.html)
@@ -6,6 +8,9 @@
 [Tutorial on swerve drive Odometry (WPIlib)](https://docs.wpilib.org/en/stable/docs/software/kinematics-and-odometry/swerve-drive-odometry.html)
 
 [Coordinate system tutorial (WPIlib)](https://docs.wpilib.org/en/stable/docs/software/basic-programming/coordinate-system.html)
+
+### for Pathplanning / visualization
+[PathPlanner documentation](https://frc.autos/home.html)
 
 
 ***
