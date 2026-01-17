@@ -9,8 +9,11 @@
 
 [Coordinate system tutorial (WPIlib)](https://docs.wpilib.org/en/stable/docs/software/basic-programming/coordinate-system.html)
 
+
 ### for Pathplanning / visualization
 [PathPlanner documentation](https://frc.autos/home.html)
+
+[Choreo documentation](https://choreo.autos/)
 
 
 ***
