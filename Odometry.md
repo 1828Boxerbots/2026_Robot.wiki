@@ -10,6 +10,10 @@
 
 [Coordinate system tutorial (WPIlib)](https://docs.wpilib.org/en/stable/docs/software/basic-programming/coordinate-system.html)
 
+## For implementing Autonomous
+[AquaFerminator repo (our 2025 bot](https://github.com/1828Boxerbots/Aquaferminator/blob/main/src/main/cpp/RobotContainer.cpp)
+
+[WPIlib's tutorial on implementing commands](https://docs.wpilib.org/en/stable/docs/software/commandbased/commands.html)
 
 ## For Pathplanning / visualization
 ### Path Planner
