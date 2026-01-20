@@ -1,3 +1,9 @@
+
+# Deadlines:
+### Wednesday:
+* Finish basic Odometry: Driving in a straight line
+
+
 # Resources:
 
 ## For Implementing Swerve
@@ -33,15 +39,3 @@ Task
 Making an Odometry system for the robot, which basicially gives it spacial awareness
 
 
-***
-
-### TODO
-* Read odometry from the robot
-* Make the robot run in a straight line using odometry and read that output
-* Download Pathweaver, etc
-
-***
-
-### LOGS:
-
-1/17/25
