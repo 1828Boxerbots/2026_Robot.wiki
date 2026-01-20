@@ -2,6 +2,8 @@
 
 ## For Implementing Swerve
 
+[THE Swerve example code by Rev (2026 version check if updated) ](https://github.com/REVrobotics/MAXSwerve-Cpp-Template/releases/tag/v2025.1)
+
 [Introduction to Kinematics / Odometry (WPIlib)](https://docs.wpilib.org/en/stable/docs/software/kinematics-and-odometry/intro-and-chassis-speeds.html)
 
 [Swerve drive kinematics (WPIlib)](https://docs.wpilib.org/en/stable/docs/software/kinematics-and-odometry/swerve-drive-kinematics.html)
