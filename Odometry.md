@@ -1,6 +1,6 @@
 
 # Deadlines:
-### Wednesday:
+### Wednesday (1/21/2026, 8pm):
 * Finish basic Odometry: Driving in a straight line
 
 
