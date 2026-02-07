@@ -33,6 +33,11 @@
 [Choreo documentation](https://choreo.autos/)
 
 
+
+## For On the Fly Path Generation
+[On the fly path creation docs](https://pathplanner.dev/pplib-create-a-path-on-the-fly.html)
+[Following a single path (how we may load it)](https://pathplanner.dev/pplib-follow-a-single-path.html)
+
 ***
 Task
 
