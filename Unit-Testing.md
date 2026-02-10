@@ -10,7 +10,7 @@
 
 [Google Test Github page](https://github.com/google/googletest)
 
-* Google Test could be very useful for our unit testing. Good documentation supposedly
+
 
 
 [Simulation documentation (WPIlib docs ](https://docs.wpilib.org/en/stable/docs/software/wpilib-tools/robot-simulation/introduction.html)
