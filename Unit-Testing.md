@@ -10,6 +10,7 @@
 
 [Google Test Github page](https://github.com/google/googletest)
 
+[REV SparkMax Simulation docs](https://docs.revrobotics.com/revlib/spark/sim/simulation-getting-started)
 
 
 
