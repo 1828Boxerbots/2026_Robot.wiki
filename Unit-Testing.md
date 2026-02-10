@@ -18,5 +18,7 @@
 
 
 
-[revlib api](https://codedocs.revrobotics.com/cpp/namespaces.html)
+[Revlib API docs](https://codedocs.revrobotics.com/cpp/namespaces.html)
+
+[WPIlib API docs](https://github.wpilib.org/allwpilib/docs/release/cpp/index.html)
 
